@@ -11,7 +11,7 @@
 ![Alura](https://img.shields.io/badge/Alura-Imersão%20Dados-0A3871)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
-## English overview
+## English Overview
 
 An interactive salary analytics dashboard built with Pandas, Streamlit, and Plotly. Users can filter the dataset by year, seniority, contract type, and company size, then explore salary indicators, role rankings, work arrangements, and geographic comparisons.
 
