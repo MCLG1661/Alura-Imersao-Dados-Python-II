@@ -378,7 +378,7 @@ O projeto utiliza:
 
 ```text
 pandas==2.2.3
-streamlit==1.44.1
+streamlit==1.54.0
 plotly==5.24.1
 ```
 
