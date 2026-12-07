@@ -2,14 +2,14 @@
 
 > Data App interativo desenvolvido com **Python, Pandas, Streamlit e Plotly** para explorar salários, senioridade, contratos, modalidades de trabalho e distribuição geográfica de profissionais da área de Dados.
 
-![Python](https://img.shields.io/badge/Python-Data%20Analytics-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Data%20App-FF4B4B?logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly&logoColor=white)
-![Data Visualization](https://img.shields.io/badge/Data-Visualization-2E8B57)
-![Dashboard](https://img.shields.io/badge/Data-Interactive%20Dashboard-7952B3)
-![Alura](https://img.shields.io/badge/Alura-Imers%C3%A3o%20Dados-0A3871)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Python](docs/badges/badge-908457ae5a341d3d9a66.svg)
+![Pandas](docs/badges/badge-638cb1edbbe67a342674.svg)
+![Streamlit](docs/badges/badge-4c11a4c7f1a35e2b418b.svg)
+![Plotly](docs/badges/badge-a2c61e21afa3f66b52d7.svg)
+![Data Visualization](docs/badges/badge-427d5a2d7a401da3e987.svg)
+![Dashboard](docs/badges/badge-c89b183c04bf64e4643b.svg)
+![Alura](docs/badges/badge-96c51da91d95d9ce7baf.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
