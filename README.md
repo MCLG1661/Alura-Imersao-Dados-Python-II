@@ -8,8 +8,8 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly&logoColor=white)
 ![Data Visualization](https://img.shields.io/badge/Data-Visualization-2E8B57)
 ![Dashboard](https://img.shields.io/badge/Data-Interactive%20Dashboard-7952B3)
-![Alura](https://img.shields.io/badge/Alura-Imersão%20Dados-0A3871)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Alura](https://img.shields.io/badge/Alura-Imers%C3%A3o%20Dados-0A3871)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
